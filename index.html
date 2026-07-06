@@ -8,15 +8,19 @@
     </style>
 </head>
 <body>
-    <h2>Personal Finance Manager</h2>
+    <div class="container">
+        <h2>Personal Finance Manager</h2>
 
-    <input type="text" id="desc" placeholder="Description">
-    <input type="number" name="" id="amt" placeholder="Amount">
-    <button onclick="{addTransaction()}">Add</button>
+        <input type="text" id="description" placeholder="Description">
+        <input type="number" name="" id="amount" placeholder="Amount">
 
-    <div id="list">
+        <button id="addBtn"onclick="{addTransaction()}">Add</button>
 
+        <div id="list">
+
+        </div>
     </div>
+    
 
     <script src="script.js">
         

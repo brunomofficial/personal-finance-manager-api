@@ -1,13 +1,79 @@
 body{
     font-family:sans-serif;
+    display: flex;
+}
+
+button {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
     max-width:500px;
     margin:20px auto;
+    background-color: rgb(226, 226, 226);
+    border-radius: 10px;
+    padding: 20px;
+    align-items: center;
+}
+
+#description, #amount {
+    width: 200px;
+    padding: 5px;
+    border-radius: 10px;
+    border: 2px solid rgb(183, 182, 182);
+    margin-block: 5px;
+}
+
+#addBtn {
+    width: 60px;
+    font-size: 1.2rem;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 20px;
 }
         
 .item{
     border-bottom:1px solid #ccc;
     padding:10px;
     display:flex;
-    justify-content:space-between;
-    font-family:monospace;
+    width: 100%;
+    justify-content:space-around;
+    font-family: Helvetica, sans-serif;
+}
+
+#list {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.itemDescription {
+    font-weight: bold;
+}
+
+.itemAmount {
+    font-family: monospace, 'Franklin Gothic Medium';
+}
+
+.delBtn {
+    color: rgb(107, 2, 2);
+    border-radius: 10px;
+    border: none;
+}
+
+.delBtn:hover {
+    background-color: rgb(210, 75, 75);
 }

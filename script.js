@@ -1,20 +1,22 @@
 const listDiv = document.getElementById("list");
+
 async function fetchTransactions(){
     const res = await fetch('/api/transactions');
     const data = await res.json();
 
     listDiv.innerHTML = data.map(t=>`
         <div class = "item">
-            <span>${t.description} : $${t.amount}</span>
-            <button onclick="deleteTransaction(${t.id})">Delete</button>
+            <span class="itemDescription">${t.description}</span>
+            <span class="itemAmount">$${t.amount}</span>
+            <button class="delBtn" onclick="deleteTransaction(${t.id})">delete</button>
         </div>
         `
     ).join('');
 }
 
 async function addTransaction(){
-    const description = document.getElementById("desc").value;
-    const amount = document.getElementById("amt").value;
+    const description = document.getElementById("description").value;
+    const amount = document.getElementById("amount").value;
 
     await fetch('/api/transactions', {
         method: 'POST',
